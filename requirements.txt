@@ -1,0 +1,10 @@
+fonetika
+hdbscan
+numpy
+ollama
+pandas
+python-Levenshtein
+scikit-learn
+sentence-transformers
+tqdm
+umap-learn
